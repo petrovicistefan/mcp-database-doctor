@@ -1860,5 +1860,54 @@
         "publishedAt": "2026-11-17T22:32:17Z"
       }
     }
+  },
+  {
+    "date": "2026-12-07",
+    "npm": {
+      "downloads24h": 12,
+      "downloads7d": 83,
+      "version": "0.1.3",
+      "publishedAt": "2026-11-17T22:32:03.846Z"
+    },
+    "github": {
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "openPullRequests": 0,
+      "contributors": 2,
+      "contributorsMayBeTruncated": false,
+      "recentCommits": [
+        {
+          "sha": "11a5a0b340745f5c6b85f813831da744765f3f9d",
+          "date": "2026-11-30T20:10:45Z",
+          "message": "chore(metrics): record daily adoption snapshot"
+        },
+        {
+          "sha": "337cc01960ded0574f1d123c62075f72bd5bdb25",
+          "date": "2026-11-23T19:12:14Z",
+          "message": "chore(metrics): record daily adoption snapshot"
+        },
+        {
+          "sha": "d10f7c1150504288ade1befea6fa9af31d4a9177",
+          "date": "2026-11-17T23:33:45Z",
+          "message": "docs: strengthen discovery SEO (package metadata, README intro, registry description)"
+        },
+        {
+          "sha": "1d4a2fee014a0aff8d90ec879ddeceacbd9cb6e2",
+          "date": "2026-11-17T22:20:53Z",
+          "message": "Merge pull request #4 from petrovicistefan/release/0.1.3"
+        },
+        {
+          "sha": "cae1f3a3020fdd00d743c1ac4677fc075504d04b",
+          "date": "2026-11-17T22:20:47Z",
+          "message": "release: 0.1.3 version source of truth and check:rules"
+        }
+      ],
+      "latestRelease": {
+        "tag": "v0.1.3",
+        "publishedAt": "2026-11-17T22:32:17Z"
+      }
+    }
   }
 ]
